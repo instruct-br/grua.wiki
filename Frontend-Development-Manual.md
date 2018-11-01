@@ -12,7 +12,6 @@ These assets can be created with:
 cd webapp/
 npm install
 npm run build
-cd ..
 ```
 
 ## Watch changes from `scss` and `js`
