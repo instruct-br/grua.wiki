@@ -12,3 +12,10 @@ npm run watch:scss
 ```bash
 npm run watch:js
 ```
+
+## Important to know
+* Development and build uses NPM Scripts that can be evaluated and configured in Package-json;
+* The project uses BEM methodology for classes in HTML and CSS;
+* CSS does not use any framework and is developed using SASS;
+* Avoid using third-party JS libraries;
+* JS development should be using ES6+;
