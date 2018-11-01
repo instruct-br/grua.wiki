@@ -1,5 +1,3 @@
-![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
-
 If you would like to contribute with GRUA's front-end, please follow this manual.
 Thank you for contributing!
 
