@@ -26,10 +26,10 @@ npm run watch:js
 
 ## Important to know
 * Development and build uses NPM Scripts that can be evaluated and configured in Package-json;
-* The project uses [BEM](https://en.bem.info/methodology/) methodology for classes in HTML and CSS;
-* CSS does not use any framework and is developed using [SASS](https://sass-lang.com/);
+* The project uses _[BEM](https://en.bem.info/methodology/)_ methodology for classes in HTML and CSS;
+* CSS does not use any framework and is developed using _[SASS](https://sass-lang.com/)_;
 * Avoid using third-party JS libraries;
 * JS development should be using ES6+.
 
 ## OBS
-There is a work in progress, to separate the front end from the back end, using the [Vue.js](https://vuejs.org/) framework.
+There is a work in progress, to separate the front end from the back end, using the _[Vue.js](https://vuejs.org/)_ framework.
