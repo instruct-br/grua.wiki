@@ -6,7 +6,7 @@ Inside the folder `webapp`, there is a folder called `frontend` where you can fi
 
 ## Generate Assets Locally
 Frontend static assets are mapped with local files in the development containers.
-To generate assets locally you need to install JS dependencies: _[npm 6.4.1](https://www.npmjs.com/)_ and _[node v8.12.0](https://nodejs.org/en/)_.
+To generate assets locally you need to install JS dependencies: _[npm](https://www.npmjs.com/)_ and _[node](https://nodejs.org/en/)_.
 These assets can be created with:
 ```
 cd webapp/
