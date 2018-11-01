@@ -1,1 +1,1 @@
-If you want to change something on the front end of the GRUA, follow this manual.
+If you want to modify something on the front end of the GRUA, follow this guide.
