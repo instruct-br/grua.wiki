@@ -1,4 +1,4 @@
-If you would like to contribute with the front end of the GRUA, please follow this guide.
+If you would like to contribute with the front end of the GRUA, please follow this manual.
 
 ## Which folder to modify
 Inside the folder webapp, there is a folder called frontend where you can find the assets and templates of the GRUA.
